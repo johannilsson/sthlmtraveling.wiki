@@ -1,6 +1,7 @@
 This is a list of public transport phone application use cases.  It is the result of Johan Nilsson (of Android stlmtraveling fame) and Johan Walles (of Android SL fame) having a fika and discussing cooperation.
 
 h1. Use Cases
+
 This list is roughly sorted in order of real-world usefulness.
 
 h2. Take me Home
