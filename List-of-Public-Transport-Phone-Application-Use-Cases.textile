@@ -1,6 +1,7 @@
 This is a list of public transport phone application use cases.  It is the result of Johan Nilsson (of Android stlmtraveling fame) and Johan Walles (of Android SL fame) having a fika and discussing cooperation.
 
 h1. Use Cases
+This list is roughly sorted in order of real-world usefulness.
 
 h2. Take me Home
 * Johan wants to go home from where he is currently.
@@ -10,6 +11,7 @@ h2. Take me Home
 
 h2. Take me to Work
 * Johan wants to go to work, and just wants to know which train to take.
+* He probably starts at home every time for this trip, so a bookmark for the whole trip could work here.
 
 h2. Go Visit a Friend
 * Johan wants to go visit a friend.
