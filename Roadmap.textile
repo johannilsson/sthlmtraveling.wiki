@@ -20,3 +20,4 @@ h3. Uncategorized
 * Change order of favorites
 * Crowdsourcing irregularities (twitter?)
 * Places (named stops)
+* Advanced search, like the one on sl.se
