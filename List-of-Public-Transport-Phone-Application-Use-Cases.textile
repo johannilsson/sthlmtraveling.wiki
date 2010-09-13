@@ -1,0 +1,24 @@
+This is a list of public transport phone application use cases.  It is the result of Johan Nilsson (of Android stlmtraveling fame) and Johan Walles (of Android SL fame) having a fika and discussing cooperation.
+
+h1. Use Cases
+
+h2. Take me Home
+* Johan wants to go home from where he is currently.
+* This could be the most common use case.
+* Should require few clicks.
+* Should be able to show the way to the nearest station / bus stop, since it's possible that Johan doesn't know where he is.
+
+h2. Take me to Work
+* Johan wants to go to work, and just wants to know which train to take.
+
+h2. Go Visit a Friend
+* Johan wants to go visit a friend.
+* He needs to be able to select his friend using the phone book.
+* Updating the phone book with actual addresses is not the responsibility of the traveling application, get something else for that.
+
+h2. Go to Stadshuset to
+* Johan wants to go to Stadshuset but doesn't know its address.  He can find it on a map though.
+* This requires Johan to be able to request a location from a map.
+
+h2. Go to some Specific Subway Stop
+* Is this really common?  When does this happen in real life?
