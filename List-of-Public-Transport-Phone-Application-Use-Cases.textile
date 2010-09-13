@@ -24,4 +24,4 @@ h2. Go to Stadshuset to
 * This requires Johan to be able to request a location from a map.
 
 h2. Go to some Specific Subway Stop
-* Is this really common?  When does this happen in real life?
+* For some locations, SL provides quite bad suggestions when fed a coordinate.  Going to or from a specific stop in SL's database works around those issues.
