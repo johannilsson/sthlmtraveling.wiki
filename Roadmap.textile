@@ -1,16 +1,7 @@
 h3. 1.4
 
-* Reworked routes list that does the route search DONE
-* Support for search shortcuts DONE
-* Alert for network problems DONE
-* Reverse a search, switch start and end point from routes list and detail view DONE
-* Start and end points visible in the routes list
-
-h3. 1.5
-
 * Use contacts as a source for start and end point
 * Support for arrival time
-* Support for changing departure and arrival time from the beginning
 * Delete favorite route direct from favorites list
 
 h3. 2.0
@@ -28,3 +19,4 @@ h3. Uncategorized
 * Change order of favorites
 * Reverse a search direct for a favorite
 * Crowdsourcing irregularities (twitter?)
+* Places (named stops)
