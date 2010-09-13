@@ -1,3 +1,7 @@
+h3. 1.3.1
+
+* Alert for network problems
+
 h3. 1.4
 
 * Reworked routes list that does the route search
