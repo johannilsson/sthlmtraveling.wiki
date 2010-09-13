@@ -1,0 +1,4 @@
+* Real time
+* Search history
+* Favorite routes
+* Switch Departure time to arrival time
