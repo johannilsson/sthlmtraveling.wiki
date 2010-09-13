@@ -21,3 +21,4 @@ h3. Uncategorized
 * Crowdsourcing irregularities (twitter?)
 * Places (named stops)
 * Advanced search, like the one on sl.se
+* Rankings for History, show most used start and end points at the top.
