@@ -24,3 +24,7 @@ h3. 2.0
 * Reworked UI
 
 Things can and will probably change.
+
+h3. Uncategorized
+
+* Buy SMS ticket for route
