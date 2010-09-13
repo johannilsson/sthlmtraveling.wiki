@@ -8,6 +8,7 @@ h3. 1.4
 h3. 1.5
 
 * Use contacts as a source for start and end point
+* Support for arrival time
 * Support for changing departure and arrival time from the beginning
 * Reverse a search, switch start and end point from routes list and detail view
 
