@@ -27,3 +27,4 @@ h3. Uncategorized
 * Buy SMS ticket for route
 * Change order of favorites
 * Reverse a search direct for a favorite
+* Crowdsourcing irregularities (twitter?)
