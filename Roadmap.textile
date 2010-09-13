@@ -1,13 +1,10 @@
-h3. 1.3.1
-
-* Alert for network problems
-
 h3. 1.4
 
 * Reworked routes list that does the route search
 * Support for search shortcuts
 * Start and end points visible in the routes list
 * Delete favorite route direct from favorites list
+* Alert for network problems
 
 h3. 1.5
 
@@ -28,3 +25,4 @@ Things can and will probably change.
 h3. Uncategorized
 
 * Buy SMS ticket for route
+* Change order of favorites
