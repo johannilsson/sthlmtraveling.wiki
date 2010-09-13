@@ -4,7 +4,7 @@ h1. Use Cases
 
 This list is roughly sorted in order of real-world usefulness.
 
-h2. Take me Home
+h2. Take me Home Now
 * Johan wants to go home from where he is currently.
 * This could be the most common use case.
 * Should require few clicks.
