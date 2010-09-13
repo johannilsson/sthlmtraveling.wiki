@@ -1,0 +1,21 @@
+h3. 1.4
+
+* Reworked routes list that does the route search
+* Support for search shortcuts
+* Start and end points visible in the routes list
+* Delete favorite route direct from favorites list
+
+h3. 1.5
+
+* Use contacts as a source for start and end point
+* Support for changing departure and arrival time from the beginning
+* Reverse a search, switch start and end point from routes list and detail view
+
+h3. 2.0
+
+* Realtime
+* Map view
+* Swedish translation
+* Reworked UI
+
+Things can and will probably change.
