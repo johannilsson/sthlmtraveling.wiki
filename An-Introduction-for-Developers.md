@@ -19,15 +19,15 @@ To compile the code a class named ApiConf needs to be created in the package `co
 
 ## Forking and contributions
 
-Contributers are recommended to fork the app on GitHub (but you don't have too). When done with your changes press Pull Request and write a simple explanation of your changes. I will then be notified to merge the changes to main branch.
+GitHub has some great articles on [how to get started with Git and GitHub](http://help.github.com/) and on [forking a project](http://help.github.com/forking/). If you encounter any problems don't hesitate to ask me.
 
-GitHub has some good guides of [how to get started with Git and GitHub](http://help.github.com/) and an guide to [fork a project](http://help.github.com/forking/). If you encounter any problems don't hesitate to ask me.
+Contributers are recommended to fork the app on GitHub (but you don't have too). When done with your changes press Pull Request and write a simple explanation of your changes. I will then be notified to merge the changes to main branch.
 
 One fix per commit. If a commit closes an open issue add `closes #12` in your commit message to close issue 12.
 
 All code that is contributed must be compliant with [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0.html). Graphics can be under another license but the app must have permissions to use it.
 
-## Code Style Guidelines for Contributors
+### Code Style Guidelines
 
 Contributers are recommended to follow the Android [Code Style Guidelines](http://source.android.com/source/code-style.html) with exception for line length that I try to hold to 80 columns where possible.
 
