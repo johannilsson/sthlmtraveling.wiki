@@ -1,18 +1,43 @@
 The app consist of two parts. The app (obvious) and a backend service. The app is open sourced but the backend is not. The main reason for this is because it's using API:s provided by SL (Stockholm Public Transport) that is not allowed to be used without a contract with SL. The backend also groups some API calls deals with caching and adds some functionality that is currently missing in the provided API:s.
 
+## API Key
+
 To be able to contribute and or to compile and run the code your self you need to obtain a API key. To do this simple send an email to sthlmtraveling@markupartist.com. 
 
-To compile the code a class named ApiConf needs to be created in the package com.markupartist.sthlmtraveling.provider. The boilerplate for this class is as follows;
+To compile the code a class named ApiConf needs to be created in the package `com.markupartist.sthlmtraveling.provider`. The boilerplate for this class is as follows;
 
-```package com.markupartist.sthlmtraveling.provider;
-   public class ApiConf {
-      public static String KEY = "YOUR API KEY";
-      public static String get(String s) {
-          return s;
-      }
-     public static String apiEndpoint() {
-        return "PATH TO ENDPOINT";
-     }
-  }
-```
+    package com.markupartist.sthlmtraveling.provider;
+    public class ApiConf {
+        public static String KEY = "YOUR API KEY";
+        public static String get(String s) {
+            return s;
+        }
+        public static String apiEndpoint() {
+            return "PATH TO ENDPOINT";
+        }
+    }
 
+## Forking and contributions
+
+Contributers are recommended to fork the app on GitHub (but you don't have too). When done with your changes press Pull Request and write a simple explanation of your changes. I will then be notified to merge the changes to main branch.
+
+GitHub has some good guides of [how to get started with Git and GitHub](http://help.github.com/) and an guide to [fork a project](http://help.github.com/forking/). If you encounter any problems don't hesitate to ask me.
+
+One fix per commit. If a commit closes an open issue add `closes #12` in your commit message to close issue 12.
+
+All code that is contributed must be compliant with [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0.html). Graphics can be under another license but the app must have permissions to use it.
+
+## Code Style Guidelines for Contributors
+
+Contributers are recommended to follow the Android [Code Style Guidelines](http://source.android.com/source/code-style.html) with exception for line length that I try to hold to 80 columns where possible.
+
+In short that is;
+
+* Indentation: 4 spaces, no tabs.
+* Line length: 80 columns
+* Field names: Non-public, non-static fields start with m.
+* Braces: Opening braces don't go on their own line.
+* Acronyms are words: Treat acronyms as words in names, yielding XmlHttpRequest, getUrl(), etc.
+* Consistency: Look at what's around you!
+
+Have fun and remember we do this in our spare time so don't be to serious :)
