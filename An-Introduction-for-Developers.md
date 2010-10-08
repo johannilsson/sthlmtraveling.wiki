@@ -1,8 +1,8 @@
-The app consist of two parts. The app (obvious) and a backend service. The app is open sourced but the backend is not. The main reason for this is because it's using API:s provided by SL (Stockholm Public Transport) that is not allowed to be used without a contract with SL. The backend also groups some API calls deals with caching and adds some functionality that is currently missing in the provided API:s.
+The app consist of two parts. The app (obvious) and a backend service. The app is open sourced but the backend is not. The main reason for this is because it's using API:s provided by SL (Stockholm Public Transport) that is not allowed to be used without a contract with SL. The backend also groups some API calls, deals with caching and adds some functionality that is currently missing in the provided API:s.
 
 ## API Key
 
-To be able to contribute and or to compile and run the code your self you need to obtain a API key. To do this simple send an email to sthlmtraveling@markupartist.com. 
+To be able to contribute and or to compile and run the code your self you need to obtain an API key. To do this simple send an email to sthlmtraveling@markupartist.com with a line or two about your ideas for the project.
 
 To compile the code a class named ApiConf needs to be created in the package `com.markupartist.sthlmtraveling.provider`. The boilerplate for this class is as follows;
 
@@ -19,11 +19,11 @@ To compile the code a class named ApiConf needs to be created in the package `co
 
 ## Forking and contributions
 
-GitHub has some great articles on [how to get started with Git and GitHub](http://help.github.com/) and on [forking a project](http://help.github.com/forking/). If you encounter any problems don't hesitate to ask me.
+GitHub has some great articles on [how to get started with Git and GitHub](http://help.github.com/) and how to [fork a project](http://help.github.com/forking/). If you encounter any problems don't hesitate to ask me.
 
 Contributers are recommended to fork the app on GitHub (but you don't have too). When done with your changes press Pull Request and write a simple explanation of your changes. I will then be notified to merge the changes to main branch.
 
-One fix per commit. If a commit closes an open issue add `closes #12` in your commit message to close issue 12.
+One fix per commit. If say a a commit closes the open issue 12. Just add `closes #12` in your commit message to close this issue automagically.
 
 All code that is contributed must be compliant with [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0.html). Graphics can be under another license but the app must have permissions to use it.
 
