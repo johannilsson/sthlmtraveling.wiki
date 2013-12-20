@@ -1,5 +1,19 @@
 The app consist of two parts. The app (obvious) and a backend service. The app is open sourced but the backend is not. The main reason for this is because it's using API:s provided by SL (Stockholm Public Transport) that is not allowed to be used without a contract with SL. The backend also groups some API calls, deals with caching and adds some functionality that is currently missing in the provided API:s.
 
+### Installation
+
+The project is built using Gradle. 
+
+Before setting up the project make sure that the most recent development tools is installed.
+
+From the Android SDK Manager install the Android Support Repository, Google Play Services & Google Repository found in the extras section.
+
+If you are using Android Studio, make sure to update it to the most recent version.
+
+For the Android Studio project to run properly, clone the project to a directory named sthlmtraveling-app.
+
+    git clone git@github.com:johannilsson/sthlmtraveling.git sthlmtraveling-app
+
 ## API Key
 
 To be able to contribute and or to compile and run the code your self you need to obtain an API key. To do this simple send an email to sthlmtraveling@markupartist.com with a line or two about your ideas for the project.
