@@ -39,6 +39,8 @@ GitHub has some great articles on [how to get started with Git and GitHub](http:
 
 Contributers are recommended to fork the app on GitHub (but you don't have too). When done with your changes press Pull Request and write a simple explanation of your changes. I will then be notified to merge the changes to main branch.
 
+For an introduction of how to keep your fork in sync refer to the GitHub tutorial [Syncing a fork](https://help.github.com/articles/syncing-a-fork).
+
 One fix per commit. If say a a commit closes the open issue 12. Just add `closes #12` in your commit message to close this issue automagically.
 
 All code that is contributed must be compliant with [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0.html). Graphics can be under another license but the app must have permissions to use it.
