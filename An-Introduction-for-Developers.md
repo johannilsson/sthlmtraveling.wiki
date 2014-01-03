@@ -47,13 +47,13 @@ All code that is contributed must be compliant with [Apache License 2.0](http://
 
 ### Code Style Guidelines
 
-Contributers are recommended to follow the Android [Code Style Guidelines](http://source.android.com/source/code-style.html) with exception for line length that I try to hold to 80 columns where possible.
+Contributers are recommended to follow the Android [Code Style Guidelines](http://source.android.com/source/code-style.html).
 
 In short that is;
 
 * Indentation: 4 spaces, no tabs.
-* Line length: 80 columns
-* Field names: Non-public, non-static fields start with m.
+* Line length: 100 columns.
+* Field names: Non-public, non-static fields start with m. static fields start with s.
 * Braces: Opening braces don't go on their own line.
 * Acronyms are words: Treat acronyms as words in names, yielding XmlHttpRequest, getUrl(), etc.
 * Consistency: Look at what's around you!
