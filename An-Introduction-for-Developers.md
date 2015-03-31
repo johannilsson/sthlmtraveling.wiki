@@ -1,4 +1,4 @@
-The app consist of two parts. The client (app) and a backend service. The client is open sourced but the backend is not. The backend groups some API calls, deals with caching and adds some functionality that is currently missing in the provided API:s.
+The project consist of two parts. The client (app), this repository and a backend service. The client is open sourced but the backend is not. The backend groups some API calls, deals with caching and adds some functionality that is currently missing in the provided API:s.
 
 ### Installation
 
@@ -6,7 +6,7 @@ The project is built using Gradle.
 
 Before setting up the project make sure that the most recent development tools is installed.
 
-From the Android SDK Manager install the Android Support Repository & the Google Repository found in the extras section.
+From the Android SDK Manager install the Android Support Repository and the Google Repository found in the extras section.
 
 If you are using Android Studio, make sure to update it to the most recent version.
 
